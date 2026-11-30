@@ -28,7 +28,7 @@
 26. “I see no good reason to…”
 27. “The heaviness of empty arms…”
 28. “There was one extra person in every photograph…”
-29. “It was not your ordinary…” [The Carousel Between Us]("C:\Documents\BookSS\Romance Novel\The Carousel Between Us.docx")
+29. “It was not your ordinary…” ["The Carousel Between Us - Chapter 1"]("c:\Documents\BookSS\Romance Novel\The Carousel Between Us_01.docx")
 30. “Sometimes the darkest things hide in the light…”
 31. “He/she knew the question. It was the answer that bothered him/her…”
 32. “S/he wondered where the door went…”
@@ -50,5 +50,6 @@
 47. “…it wasn’t the first time…” ["Fluffocalypse"]("c:\Documents\BookSS\Short Stories\Fluffocalypse.docx")
 48. “He/She has never seen anything like it…” ["Just Birds"]("c:\Documents\BookSS\Short Stories\Just Birds.docx")
 49. “The worst thing about the holiday was…”["It Wasn't the Turkey's Fault"]("C:\Documents\BookSS\Short Stories\It Wasn't the Turkey's Fault.docx")
-50. “It was the first time s/he’d had it” ["The Things We Bury"]("c:\Documents\BookSS\Short Stories\The Things We Bury.docx") - Actually includes all 50 prompts.
-51. “It seemed like such a small thing at the time…”
+50. “It was the first time s/he’d had it” ["The Things We Bury"]("c:\Documents\BookSS\Short Stories\The Things We Bury.docx") - Actually includes all 1-50 prompts.
+51. “It seemed like such a small thing at the time…”["The Carousel Between Us - Chapter 2"]("c:\Documents\BookSS\Romance Novel\The Carousel Between Us_02.docx")
+52. “…and the thunder swallowed the unearthly sound, but the lightning betrayed…”
