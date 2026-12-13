@@ -53,4 +53,5 @@
 50. “It was the first time s/he’d had it” ["The Things We Bury"]("c:\Documents\BookSS\Short Stories\The Things We Bury.docx") - Actually includes all 1-50 prompts.
 51. “It seemed like such a small thing at the time…”["The Carousel Between Us - Chapter 2"]("c:\Documents\BookSS\Romance Novel\The Carousel Between Us_02.docx")
 52. “…and the thunder swallowed the unearthly sound, but the lightning betrayed…” ["Fire Devils"]("c:\Documents\BookSS\Short Stories\Fire Devils.docx")
-53. “It wasn’t in the wanting…”
+53. “It wasn’t in the wanting…” ["Mine Could Wait"]("c:\Documents\BookSS\Short Stories\Mine Could Wait.docx")
+54. “When they heard the announcement...”
