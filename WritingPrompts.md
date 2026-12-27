@@ -54,4 +54,6 @@
 51. “It seemed like such a small thing at the time…”["The Carousel Between Us - Chapter 2"]("c:\Documents\BookSS\Romance Novel\The Carousel Between Us_02.docx")
 52. “…and the thunder swallowed the unearthly sound, but the lightning betrayed…” ["Fire Devils"]("c:\Documents\BookSS\Short Stories\Fire Devils.docx")
 53. “It wasn’t in the wanting…” ["Mine Could Wait"]("c:\Documents\BookSS\Short Stories\Mine Could Wait.docx")
-54. “When they heard the announcement...”
+54. “When they heard the announcement..." ["Snow Day"]("c:\Documents\BookSS\Short Stories\Snow Day.docx")
+55. “That they could not change their trajectory was the problem…”
+56. “His/her mother's face had begun to emerge…”
